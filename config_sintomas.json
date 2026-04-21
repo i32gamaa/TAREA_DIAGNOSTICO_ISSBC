@@ -1,0 +1,34 @@
+{
+  "titulo_app": "Sistema Avanzado de Diagnosis Automotriz basado en Inferencia",
+  "atributos": {
+    "Tipo de Motor": [
+      "Seleccione una opción...",
+      "Diésel (Inyección Directa / Common Rail)",
+      "Gasolina (Inyección Directa)",
+      "Gasolina (Inyección Indirecta)",
+      "Híbrido (Combustión / Eléctrico)"
+    ],
+    "Sistema Sospechoso": [
+      "Seleccione una opción...",
+      "Alimentación de Combustible (Bomba, Inyectores, Rampa)",
+      "Admisión y Escape (Turbo, DPF, EGR, Sonda Lambda)",
+      "Encendido y Precalentamiento (Bujías, Bobinas, Calentadores)",
+      "Refrigeración (Bomba de agua, Termostato, Radiador)",
+      "Lubricación (Bomba de aceite, Presión, Filtro)",
+      "Mecánico Base (Pistones, Válvulas, Cadena/Correa Distribución)",
+      "Gestión Electrónica (ECU, Sensores MAF/MAP, Cableado)"
+    ],
+    "Síntoma Principal": [
+      "Seleccione una opción...",
+      "Dificultad o imposibilidad de arranque",
+      "Pérdida de potencia en carga / Tirones",
+      "Humo anómalo en escape (Negro, Blanco, Azulado)",
+      "Ruidos metálicos / Golpeteo interno (Picado de biela)",
+      "Vibraciones excesivas al ralentí / Misfire",
+      "Testigo de avería motor encendido (Check Engine / MIL)",
+      "Sobrecalentamiento del bloque motor",
+      "Consumo excesivo de aceite o combustible",
+      "Presión de aceite insuficiente / Advertencia en cuadro"
+    ]
+  }
+}
