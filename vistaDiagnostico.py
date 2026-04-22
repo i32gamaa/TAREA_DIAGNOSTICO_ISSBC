@@ -463,7 +463,7 @@ class VentanaPrincipal(QMainWindow):
         layout_modelo_info.addWidget(QLabel("Módulo Inteligente Activo:"))
         self.combo_modelo_ia = QComboBox()
         # --- FIX APLICADO: Mostramos el motor correcto ---
-        self.combo_modelo_ia.addItem("Llama-3 (8B - Motor Avanzado)")
+        self.combo_modelo_ia.addItem("Mecánico")
         self.combo_modelo_ia.setEnabled(False)
         layout_modelo_info.addWidget(self.combo_modelo_ia)
         layout_llm.addLayout(layout_modelo_info)
